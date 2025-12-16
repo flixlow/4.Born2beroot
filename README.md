@@ -5,7 +5,7 @@
 ## Description
 This project provides a complete setup and comparison of different operating systems, focusing on security, virtualization, and network management. The goal is to explore system design choices, understand trade-offs between distributions, security frameworks, firewalls, and virtualization solutions, and implement a secure, functional environment.
 
-## Project goals
+### Project goals
 - Install and configure a Linux system (Debian or Rocky Linux)
 - Understand disk partitioning and Logical Volume Management (LVM)
 - Configure users, groups, sudo and password policies
@@ -25,7 +25,7 @@ This project provides a complete setup and comparison of different operating sys
 - 42 subject: Born2beroot
 - Born2beroot guide
 
-## Topics covered
+### AI usage
 - VirtualBox, UTM, hypervisors
 - CPU cores, lsblk, partitioning, LVM, lvresize
 - ISO files and attaching them to VirtualBox
@@ -38,18 +38,20 @@ This project provides a complete setup and comparison of different operating sys
 - Systemd (systemctl), services, SSL, curl, wget, shasum
 - Networking: TCP/UDP, open sockets, ports
 
-## Notes: Debian vs Rocky Linux
+## Project description
+
+### Notes: Debian vs Rocky Linux
 - Debian: community-driven, long history (since 1993), stability, conservative updates, basis for many distros (Ubuntu).
 - Rocky Linux: created in 2021 as a downstream RHEL-compatible distribution, long-term stability for enterprise use.
 
-## Notes: AppArmor vs SELinux (MAC)
+### Notes: AppArmor vs SELinux (MAC)
 - SELinux: deny-by-default, uses security labels on files/processes.
 - AppArmor: allow-by-default, uses path-based profiles to restrict applications.
 
-## Notes: UFW vs firewalld
+### Notes: UFW vs firewalld
 - UFW: simple, rule-based, good for beginners and small servers.
 - firewalld: dynamic zones and runtime configuration, more flexible for complex setups.
 
-## Notes: VirtualBox vs UTM
+### Notes: VirtualBox vs UTM
 - VirtualBox: cross-platform, widely used, good docs and community support.
 - UTM: aimed at macOS (Apple Silicon), uses Apple virtualization frameworks.
