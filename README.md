@@ -1,80 +1,55 @@
 *This project has been created as part of the 42 curriculum by flauweri.*
 
-## Description
-This project is designed to provide a complete setup and comparison of different operating systems with a focus on security, virtualization, and network management. The goal is to explore system design choices, understand the trade-offs between different Linux distributions, security frameworks, firewalls, and virtualization solutions, and implement a secure and functional environment.
+# Born2beroot — Project README
 
-### Project Goal
-- Install and configure a Linux operating system (Debian or Rocky Linux)
-- Understanding partitioning a disk
-- Set up security policies, user and group management
-- Install and configure essential services and tools (sudo, openssh, ufw, libpam-pwquality)
-- Set up a sudo policies
-- Compare OS and security/firewall/virtualization options
-- Document findings and choices
+## Description
+This project provides a complete setup and comparison of different operating systems, focusing on security, virtualization, and network management. The goal is to explore system design choices, understand trade-offs between distributions, security frameworks, firewalls, and virtualization solutions, and implement a secure, functional environment.
+
+## Project goals
+- Install and configure a Linux system (Debian or Rocky Linux)
+- Understand disk partitioning and Logical Volume Management (LVM)
+- Configure users, groups, sudo and password policies
+- Install and configure essential services and tools (sudo, OpenSSH, UFW, libpam-pwquality)
+- Compare OS choices and security/firewall/virtualization options
 
 ## Instructions
-
-To obtain the signature of the .vdi file : `shasum /home/flauweri/sgoinfre/Perso/flauweri/Born2beRoot/Born2beRoot.vdi`
-
-Copy it in a new file into the git repository : `vim signature1.txt`
-
-Compare with : `diff signature.txt signature1.txt`
-
-In Oracle VirtualBox Manager, clone the VM into goinfre.
+1. Compute the SHA-1 signature of the .vdi file:
+   `sha1sum /home/flauweri/sgoinfre/Perso/flauweri/Born2beRoot/Born2beRoot.vdi`
+2. Save the output to a file in the repository:
+   `vim signature1.txt`
+3. Compare with the provided signature:
+   `diff signature.txt signature1.txt`
+4. In Oracle VirtualBox Manager, clone the VM into goinfre and start it.
 
 ## Resources
-- 42 subject Born2beroot
-- guide Born2beroot
+- 42 subject: Born2beroot
+- Born2beroot guide
 
-## AI usage
+## Topics covered
+- VirtualBox, UTM, hypervisors
+- CPU cores, lsblk, partitioning, LVM, lvresize
+- ISO files and attaching them to VirtualBox
+- Filesystems: ext4, NTFS, APFS
+- GRUB, kernel, boot process, /boot, /root, /home, swap
+- LUKS disk encryption
+- SSH and sshd
+- PAM and libpam-pwquality
+- firewalld vs UFW
+- Systemd (systemctl), services, SSL, curl, wget, shasum
+- Networking: TCP/UDP, open sockets, ports
 
-- lsblk
-- partitioning
-- LVM
-- ISO file
-- attaching ISO to VirtualBox
-- Domain name
-- /root, /home, /swap
-- apt
-- sudo
-- difference logical volume/physical volume
-- /boot
-- LUKS
-- F, K, f, ext4
-- systeme de fichiers, ext4, NTFS,APFS
-- GRUB
-- tty1
-- x86_64
-- kernel
-- sudo -V
-- SSH
-- sshd/ssh
-- etc/
-- client/serveur
-- PAM
-- echo
-- preemption dynamic
-- /proc
-- grep
-- awk
-- TCP, UDP, sockets Unix ouvertes
-- who / whoami
-- uname
-- GNU/linux
-- lighttpd, apache, nginx
-- WorldPress
-- PHP
-- phpmyadmin
-- systemctl
-- SSL : Secure Sockets Layer
-- curl
-- wget
-- shasum
+## Notes: Debian vs Rocky Linux
+- Debian: community-driven, long history (since 1993), stability, conservative updates, basis for many distros (Ubuntu).
+- Rocky Linux: created in 2021 as a downstream RHEL-compatible distribution, long-term stability for enterprise use.
 
-## Project Description
+## Notes: AppArmor vs SELinux (MAC)
+- SELinux: deny-by-default, uses security labels on files/processes.
+- AppArmor: allow-by-default, uses path-based profiles to restrict applications.
 
-- Debian vs Rocky Linux ? Debian recommanded by the subject ofr beginner
-- AppArmor vs SELinux ?
-- UFW vs firewalld ?
-- VirtualBox vs UTM ?
-- sudo policies
+## Notes: UFW vs firewalld
+- UFW: simple, rule-based, good for beginners and small servers.
+- firewalld: dynamic zones and runtime configuration, more flexible for complex setups.
+
+## Notes: VirtualBox vs UTM
+- VirtualBox: cross-platform, widely used, good docs and community support.
+- UTM: aimed at macOS (Apple Silicon), uses Apple virtualization frameworks.
